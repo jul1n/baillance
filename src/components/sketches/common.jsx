@@ -62,7 +62,7 @@ export const Stamp = ({ x, y, line1, line2 }) => (
       fillOpacity="0.72"
       style={{ fontFamily: "var(--font-serif, Georgia, serif)", fontWeight: 600, letterSpacing: "0.12em" }}
     >
-      BAILLANCE
+      BAILANCE
     </text>
     <text x={x + 132} y={y + 18} fontSize="11" fill="currentColor" fillOpacity="0.6" style={{ fontFamily: "var(--font-serif, Georgia, serif)", fontStyle: "italic" }}>
       {line1}

@@ -11,7 +11,7 @@ export const BASE = {
 };
 
 /**
- * Les cinq thématiques de Baillance.fr.
+ * Les cinq thématiques de Bailance.fr.
  * `bg`    : couleur de fond de la section / du hero au survol
  * `ink`   : couleur du trait de la maquette filaire 3D
  * `text`  : couleur du texte posé sur `bg`
@@ -29,7 +29,7 @@ export const THEMES = [
     build: () => buildSocial("#F7E9DA"),
     el: 0.6,
     lede: "Habiter dignement ne devrait jamais relever d'une exception.",
-    body: "Le logement social est devenu le point de rencontre des grandes tensions contemporaines : crise du logement, sobriété foncière, exigences environnementales, contraintes budgétaires et attentes croissantes des habitants. Les analyses abondent, les injonctions parfois se contredisent, et il devient difficile de distinguer les évolutions profondes des réponses circonstancielles.\n\nLes Carnets Baillance proposent une lecture transversale de ces mutations, à travers les projets, les politiques publiques et les innovations qui dessinent progressivement le logement social de demain.",
+    body: "Le logement social est devenu le point de rencontre des grandes tensions contemporaines : crise du logement, sobriété foncière, exigences environnementales, contraintes budgétaires et attentes croissantes des habitants. Les analyses abondent, les injonctions parfois se contredisent, et il devient difficile de distinguer les évolutions profondes des réponses circonstancielles.\n\nLes Carnets Bailance proposent une lecture transversale de ces mutations, à travers les projets, les politiques publiques et les innovations qui dessinent progressivement le logement social de demain.",
     caption: "Axonométrie écorchée — étage courant de T4 traversants, coursive au nord, balcons plantés.",
     stamp1: "carnet n°01",
     stamp2: "logement social — axo. écorchée, 1:200",
@@ -49,7 +49,7 @@ export const THEMES = [
     build: () => buildTertiary("#DCD8C8"),
     el: 0.52,
     lede: "La ville possède déjà une partie des logements dont elle aura besoin demain.",
-    body: "Alors que des millions de mètres carrés de bureaux perdent progressivement leur fonction initiale, les besoins en logements demeurent considérables. Entre contraintes réglementaires, faisabilité économique, qualité d'usage et attentes locales, la transformation du bâti existant reste un sujet souvent abordé sous un angle unique.\n\nBaillance explore cette mutation dans toute sa complexité, en analysant les projets qui réinventent l'existant et interrogent une nouvelle manière de fabriquer la ville sans poursuivre son étalement.",
+    body: "Alors que des millions de mètres carrés de bureaux perdent progressivement leur fonction initiale, les besoins en logements demeurent considérables. Entre contraintes réglementaires, faisabilité économique, qualité d'usage et attentes locales, la transformation du bâti existant reste un sujet souvent abordé sous un angle unique.\n\nBailance explore cette mutation dans toute sa complexité, en analysant les projets qui réinventent l'existant et interrogent une nouvelle manière de fabriquer la ville sans poursuivre son étalement.",
     caption: "Dernier niveau écorché — bureaux à l'ouest, deux T4 dans la même trame à l'est.",
     stamp1: "carnet n°02",
     stamp2: "mutation tertiaire → résidentiel, sans étalement",
@@ -69,7 +69,7 @@ export const THEMES = [
     build: () => buildUrban("#222E1B"),
     el: 0.58,
     lede: "Une ville ne se résume jamais à la somme de ses bâtiments.",
-    body: "Densité, mobilité, végétalisation, commerces, équipements, mixité fonctionnelle, acceptabilité locale : chaque décision urbaine modifie un équilibre dont les effets ne deviennent parfois visibles que plusieurs années plus tard. Dans ce foisonnement d'enjeux, il devient difficile de relier les choix d'aujourd'hui aux usages de demain.\n\nLes Carnets Baillance observent les territoires où ces équilibres se construisent, afin de mieux comprendre ce qui rend une ville durablement habitable.",
+    body: "Densité, mobilité, végétalisation, commerces, équipements, mixité fonctionnelle, acceptabilité locale : chaque décision urbaine modifie un équilibre dont les effets ne deviennent parfois visibles que plusieurs années plus tard. Dans ce foisonnement d'enjeux, il devient difficile de relier les choix d'aujourd'hui aux usages de demain.\n\nLes Carnets Bailance observent les territoires où ces équilibres se construisent, afin de mieux comprendre ce qui rend une ville durablement habitable.",
     caption: "Axonométrie en gradins — commerce, cabinet, logements : la mixité se lit niveau par niveau.",
     stamp1: "carnet n°03",
     stamp2: "la ville mixte — axonométrie en gradins",
@@ -90,7 +90,7 @@ export const THEMES = [
     el: 0.6,
     scale: 0.72,
     lede: "La qualité d'un logement se mesure autant par ce que l'on ressent que par ce que l'on calcule.",
-    body: "Surface, performance énergétique, coût de construction, réglementation, industrialisation : les indicateurs se multiplient sans toujours traduire la qualité réelle d'un logement. Pourtant, lumière, proportions, acoustique, confort d'été ou générosité des espaces continuent de façonner silencieusement notre manière d'habiter.\n\nBaillance s'intéresse à cette qualité souvent difficile à mesurer mais immédiatement perceptible, en étudiant les projets qui replacent l'usage au cœur de la conception.",
+    body: "Surface, performance énergétique, coût de construction, réglementation, industrialisation : les indicateurs se multiplient sans toujours traduire la qualité réelle d'un logement. Pourtant, lumière, proportions, acoustique, confort d'été ou générosité des espaces continuent de façonner silencieusement notre manière d'habiter.\n\nBailance s'intéresse à cette qualité souvent difficile à mesurer mais immédiatement perceptible, en étudiant les projets qui replacent l'usage au cœur de la conception.",
     caption: "Axonométrie éclatée d'un duplex traversant — double hauteur, loggia, plancher acoustique.",
     stamp1: "carnet n°04",
     stamp2: "la qualité d'habiter — axonométrie éclatée",
@@ -112,7 +112,7 @@ export const THEMES = [
     rot0: -0.54,
     scale: 0.86,
     lede: "Le climat redéfinit progressivement notre manière de construire et d'habiter.",
-    body: "Confort d'été, ressources en eau, îlots de chaleur, végétalisation, résilience des bâtiments, evolution des normes : les réponses se multiplient à mesure que les épisodes climatiques s'intensifient. Entre innovations, effets d'annonce et retour à des principes bioclimatiques éprouvés, il devient parfois difficile de distinguer les adaptations durables des réponses conjoncturelles.\n\nLes Carnets Baillance analysent les stratégies qui permettent d'adapter l'habitat aux décennies à venir, sans perdre de vue la qualité architecturale ni la qualité d'usage.",
+    body: "Confort d'été, ressources en eau, îlots de chaleur, végétalisation, résilience des bâtiments, evolution des normes : les réponses se multiplient à mesure que les épisodes climatiques s'intensifient. Entre innovations, effets d'annonce et retour à des principes bioclimatiques éprouvés, il devient parfois difficile de distinguer les adaptations durables des réponses conjoncturelles.\n\nLes Carnets Bailance analysent les stratégies qui permettent d'adapter l'habitat aux décennies à venir, sans perdre de vue la qualité architecturale ni la qualité d'usage.",
     caption: "Immeuble bioclimatique coupé sur une travée — jardins d'hiver, cheminées de ventilation, le soleil d'été reste dehors.",
     stamp1: "carnet n°05",
     stamp2: "immeuble bioclimatique — coupe perspective",

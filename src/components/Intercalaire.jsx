@@ -228,7 +228,7 @@ export default function Intercalaire({ open, onClose, pageRef }) {
         const response = await fetch(webhookUrl, {
           method: "POST",
           headers: { "Content-Type": "application/json" },
-          body: JSON.stringify({ email: email.trim(), source: "Carnets Baillance" }),
+          body: JSON.stringify({ email: email.trim(), source: "Carnets Bailance" }),
         });
         if (!response.ok) throw new Error("Erreur serveur");
       } else {
@@ -341,7 +341,7 @@ export default function Intercalaire({ open, onClose, pageRef }) {
             className="ic-seq display-type mt-6 text-3xl italic leading-tight sm:text-4xl"
             style={{ fontWeight: 380 }}
           >
-            Les Carnets Baillance
+            Les Carnets Bailance
           </h2>
 
           {/* texte */}
@@ -407,7 +407,7 @@ export default function Intercalaire({ open, onClose, pageRef }) {
           {/* cartouche éditorial */}
           <footer className="ic-seq mt-10 flex items-end justify-between border-t border-current/25 pt-3">
             <p className="font-sans text-[0.56rem] font-medium uppercase tracking-[0.26em] opacity-70">
-              Carnets Baillance
+              Carnets Bailance
             </p>
             <p className="font-serif text-[0.68rem] italic opacity-70">f. C/1</p>
           </footer>

@@ -88,7 +88,7 @@ export default function ThemeSection({ theme, flip = false, onOpenCarnet }) {
             onClick={onOpenCarnet}
             className="mt-10 inline-flex items-center gap-3 border-b border-current pb-1 text-[0.66rem] font-medium uppercase tracking-[0.3em] opacity-70 transition-opacity hover:opacity-100"
           >
-            Recevoir les Carnets Baillance <span aria-hidden>→</span>
+            Recevoir les Carnets Bailance <span aria-hidden>→</span>
           </button>
         </motion.div>
       </div>

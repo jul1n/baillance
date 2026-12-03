@@ -604,7 +604,7 @@ export function planterRow(pen, a, b, n, s = 1) {
   }
 }
 
-/** Voiture non — Baillance préfère un vélo. */
+/** Voiture non — Bailance préfère un vélo. */
 export function bike(pen, x, z, { face = 0, y = 0 } = {}) {
   const c = Math.cos(face);
   const s = Math.sin(face);

@@ -1,4 +1,4 @@
-# Baillance.fr — maquette interactive
+# Bailance.fr — maquette interactive
 
 Maquette One-Page premium sur l'habitat, l'urbanisme et l'évolution de l'immobilier.
 React + Tailwind CSS v4 + Framer Motion + **Three.js** + **GSAP**.
@@ -74,7 +74,7 @@ parties cachées) par des volumes invisibles qui n'écrivent que la profondeur.
   « mise en traits » (les lignes de construction montent avant les traits forts), bascule d'élévation de caméra propre à chaque planche,
   et rotation liée au scroll via ScrollTrigger dans les sections.
 - `SheetOverlay.jsx` — l'habillage de planche par-dessus la 3D : cadre de feuille,
-  annotations manuscrites, cartouche « BAILLANCE », rose du nord.
+  annotations manuscrites, cartouche « BAILANCE », rose du nord.
 
 | Thématique | Fond | Planche 3D |
 | --- | --- | --- |

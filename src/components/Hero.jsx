@@ -59,7 +59,7 @@ export default function Hero() {
         transition={{ duration: 0.7, ease: EASE }}
       >
         <a href="#" className="font-serif text-lg italic tracking-wide sm:text-xl">
-          Baillance<span className="opacity-60">.fr</span>
+          Bailance<span className="opacity-60">.fr</span>
         </a>
         <p className="hidden text-[0.62rem] font-medium uppercase tracking-[0.32em] opacity-60 sm:block">
           Réflexions sur la ville et ses mutations
