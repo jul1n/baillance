@@ -2,7 +2,7 @@ name: Déploiement GitHub Pages
 
 on:
   push:
-    branches: [master]
+    branches: [claude/baillance-homepage-interactive-nyd1vf]
   workflow_dispatch:
 
 permissions:
