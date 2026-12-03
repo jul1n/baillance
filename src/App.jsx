@@ -5,6 +5,10 @@ import Intercalaire from "./components/Intercalaire.jsx";
 import CarnetWord from "./components/CarnetWord.jsx";
 import { BASE, THEMES } from "./data/themes.jsx";
 
+// Sur un hébergement statique (GitHub Pages), pas de script PHP pour recevoir
+// les inscriptions : VITE_SUBSCRIBE=off retire l'intercalaire et ses accès.
+const SUBSCRIBE = import.meta.env.VITE_SUBSCRIBE !== "off";
+
 export default function App() {
   const pageRef = useRef(null);
   const [carnetOpen, setCarnetOpen] = useState(false);
@@ -34,7 +38,7 @@ export default function App() {
               key={theme.id}
               theme={theme}
               flip={i % 2 === 1}
-              onOpenCarnet={openCarnet}
+              onOpenCarnet={SUBSCRIBE ? openCarnet : undefined}
             />
           ))}
 
@@ -43,13 +47,13 @@ export default function App() {
             style={{ backgroundColor: BASE.ink, color: BASE.bg }}
           >
             <p className="font-serif text-sm italic leading-relaxed opacity-70 sm:whitespace-nowrap">
-              Chaque <CarnetWord onOpen={openCarnet}>Carnet</CarnetWord> prolonge une recherche menée et éditée par Julien Houssin.
+              Chaque {SUBSCRIBE ? <CarnetWord onOpen={openCarnet}>Carnet</CarnetWord> : "Carnet"} prolonge une recherche menée et éditée par Julien Houssin.
             </p>
           </footer>
         </main>
       </div>
 
-      <Intercalaire open={carnetOpen} onClose={() => setCarnetOpen(false)} pageRef={pageRef} />
+      {SUBSCRIBE && <Intercalaire open={carnetOpen} onClose={() => setCarnetOpen(false)} pageRef={pageRef} />}
     </>
   );
 }

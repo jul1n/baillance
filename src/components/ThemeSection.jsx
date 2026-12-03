@@ -83,13 +83,15 @@ export default function ThemeSection({ theme, flip = false, onOpenCarnet }) {
             {theme.body}
           </p>
 
-          <button
-            type="button"
-            onClick={onOpenCarnet}
-            className="mt-10 inline-flex items-center gap-3 border-b border-current pb-1 text-[0.66rem] font-medium uppercase tracking-[0.3em] opacity-70 transition-opacity hover:opacity-100"
-          >
-            Recevoir les Carnets Bailance <span aria-hidden>→</span>
-          </button>
+          {onOpenCarnet && (
+            <button
+              type="button"
+              onClick={onOpenCarnet}
+              className="mt-10 inline-flex items-center gap-3 border-b border-current pb-1 text-[0.66rem] font-medium uppercase tracking-[0.3em] opacity-70 transition-opacity hover:opacity-100"
+            >
+              Recevoir les Carnets Bailance <span aria-hidden>→</span>
+            </button>
+          )}
         </motion.div>
       </div>
     </section>
