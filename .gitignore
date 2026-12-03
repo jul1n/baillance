@@ -2,3 +2,5 @@ node_modules
 dist
 *.log
 .DS_Store
+# inscriptions collectées par le serveur de développement
+inscrits.json

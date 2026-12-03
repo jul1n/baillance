@@ -1,0 +1,46 @@
+# Bailance.fr — réglages Apache / LiteSpeed (hébergement mutualisé)
+
+Options -Indexes
+DirectoryIndex index.html
+
+<IfModule mod_rewrite.c>
+  RewriteEngine On
+
+  # Les validations de certificat (Let's Encrypt) passent sans redirection
+  RewriteRule ^\.well-known/ - [L]
+
+  # Inscrits à la newsletter : jamais servis par le web (récupération par FTP)
+  RewriteRule ^api/data(/|$) - [F,L]
+
+  # www.bailance.fr -> bailance.fr
+  RewriteCond %{HTTP_HOST} ^www\.(.+)$ [NC]
+  RewriteRule ^ https://%1%{REQUEST_URI} [R=301,L]
+
+  # http -> https (le certificat SSL doit être actif)
+  RewriteCond %{HTTPS} !=on
+  RewriteCond %{HTTP:X-Forwarded-Proto} !https
+  RewriteRule ^ https://%{HTTP_HOST}%{REQUEST_URI} [R=301,L]
+</IfModule>
+
+# Fichiers JS/CSS nommés par empreinte (assets/index-XXXX.js) : cache long.
+# La page elle-même est toujours revalidée, pour qu'une mise en ligne se voie tout de suite.
+<IfModule mod_expires.c>
+  ExpiresActive On
+  ExpiresDefault "access plus 1 hour"
+  ExpiresByType text/html "access plus 0 seconds"
+  ExpiresByType text/css "access plus 1 year"
+  ExpiresByType application/javascript "access plus 1 year"
+  ExpiresByType text/javascript "access plus 1 year"
+</IfModule>
+
+<IfModule mod_headers.c>
+  <FilesMatch "\.html$">
+    Header set Cache-Control "no-cache"
+  </FilesMatch>
+  Header always set X-Content-Type-Options "nosniff"
+  Header always set Referrer-Policy "strict-origin-when-cross-origin"
+</IfModule>
+
+<IfModule mod_deflate.c>
+  AddOutputFilterByType DEFLATE text/html text/css text/javascript application/javascript application/json image/svg+xml
+</IfModule>

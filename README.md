@@ -12,6 +12,18 @@ npm run build      # build de production
 npm run preview    # prévisualisation du build
 ```
 
+## Mise en ligne (hébergement mutualisé PHP)
+
+`npm run build` produit `dist/`, à copier tel quel (son contenu, pas le dossier) dans le
+dossier du site sur le FTP, par exemple `/sites/bailance.fr/` :
+
+- `index.html` et `assets/` — le site ;
+- `.htaccess` — passage en https, `www.bailance.fr` → `bailance.fr`, cache long des fichiers
+  à empreinte, compression (le certificat SSL doit être actif avant la mise en ligne) ;
+- `api/subscribe.php` — inscriptions aux Carnets, ajoutées sans doublon dans
+  `api/data/inscrits.csv` (fermé au web, à récupérer par FTP ; ne pas supprimer ce dossier lors
+  des mises à jour). L'adresse appelée est réglée dans `.env.production`.
+
 ## Architecture
 
 - **Hero (100vh)** — cinq expressions typographiques entremêlées au centre (serif éditorial
