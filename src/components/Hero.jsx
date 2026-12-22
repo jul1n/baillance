@@ -119,7 +119,7 @@ export default function Hero() {
               onMouseEnter={() => setActive(t.id)}
               onFocus={() => setActive(t.id)}
               onClick={() => scrollTo(t.id)}
-              className="pointer-events-auto display-type relative block cursor-pointer whitespace-nowrap uppercase leading-[0.96] outline-none"
+              className="pointer-events-auto display-type relative block min-h-6 cursor-pointer whitespace-nowrap uppercase leading-[0.96] outline-none"
               style={{
                 fontSize: typo.size,
                 fontWeight: typo.style.fontWeight,
