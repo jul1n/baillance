@@ -95,3 +95,7 @@ parties cachées) par des volumes invisibles qui n'écrivent que la profondeur.
 | Urbanisme et mixité | Vert sauge | Îlot haussmannien en gradins : commerce, cabinet, logements ; dôme, tram, canopée |
 | Logement de qualité | Beige chaud | Axonométrie éclatée d'un duplex : double hauteur, mezzanine, plancher acoustique |
 | Adaptation au changement climatique | Gris perle | Immeuble bioclimatique coupé sur une travée : jardins d'hiver, cheminées de ventilation, pignon végétalisé, cycles du soleil, de l'air et de l'eau |
+
+## Licence
+
+Le code est sous [licence MIT](LICENSE). Les bibliothèques utilisées gardent leur propre licence.
